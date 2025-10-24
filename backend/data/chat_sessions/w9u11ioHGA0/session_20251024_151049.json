@@ -1,0 +1,21 @@
+{
+  "video_id": "w9u11ioHGA0",
+  "session_id": "session_20251024_151049",
+  "created_at": "2025-10-24T15:10:49.194671",
+  "updated_at": "2025-10-24T15:10:57.094070",
+  "messages": [
+    {
+      "role": "user",
+      "content": "summarize this in 200 words",
+      "timestamp": "2025-10-24T15:10:49.205261",
+      "citations": null
+    },
+    {
+      "role": "assistant",
+      "content": "The provided context discusses challenges and solutions in working with language models and information retrieval. Issues can arise when LLM context windows are too long or documents don't fit in memory, leading to improper attention by the LLM (Source 1). For example, \"notebook LM\" allows querying five documents directly, but longer contexts can cause failures (Source 1).\n\nRetrieval methods like BM25 are mentioned, which consider query term frequency, document length, and term rarity (Source 1). However, even seemingly simple queries, such as \"Middle Eastern dish,\" can be difficult due to ambiguous intent (Source 2).\n\nUnderstanding user intent is crucial, determining whether to show one specific result or multiple options (Source 3). The domain is described as \"empirical,\" emphasizing that solutions rely on evaluations (evals) and query sets rather than theoretical debates (Source 3, Source 4). Poor results can also stem from specific or \"off\" vocabulary where words have different meanings (Source 4). The overall approach stresses starting with product outcomes and solving real problems, avoiding hype and debates (Source 5).",
+      "timestamp": "2025-10-24T15:10:57.094046",
+      "citations": []
+    }
+  ],
+  "title": "summarize this in 200 words"
+}
